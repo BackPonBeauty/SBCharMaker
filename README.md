@@ -27,6 +27,8 @@ Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12�
 1. `SBCharMaker.exe` を上のファイルと同じフォルダに置いて、ダブルクリックします。
 2. 同じフォルダに `sbchars.pak`（約110 MB）ができます。エミュレーターは次の起動から読み込みます。
 
+**v15.1 から**、キャラ選択で決定したときのアナウンサーの声（追加キャラクターの名前）も入ります。v15 で作った `sbchars.pak` もそのまま使えますが、名前は鳴りません。鳴らすには、v15.1 で作り直してください（Supermodel3-PonMi 20261225 以降）。
+
 `sbchars.pak` を消せば元の4人に戻ります。リンクプレイは、**データがある人どうし、またはない人どうし**でつながります。ある人とない人は、つながりません（データを使わない部屋に入るときは、`sbchars.pak` を別のフォルダに移してください）。
 
 ---
@@ -42,7 +44,7 @@ Makes `sbchars.pak`, the data for 12 additional characters in Spikeout Final Edi
 - `sbchars.pak` contains game data: **do not distribute, share or sell it.**
 - The emulator works without it, with the game's own four characters.
 
-Put `SBCharMaker.exe` in the folder with `spikeofe.zip` (and `spikeout.zip` if your set is split), `spkrbtl.zip` and `gds-0005.chd` (MAME's names; the CHD may be in a `spkrbtl` folder), and double-click it. In link play, players with the file can join each other, and so can players without it; a player with it and one without it cannot. To join a room without the characters, move `sbchars.pak` to another folder.
+Put `SBCharMaker.exe` in the folder with `spikeofe.zip` (and `spikeout.zip` if your set is split), `spkrbtl.zip` and `gds-0005.chd` (MAME's names; the CHD may be in a `spkrbtl` folder), and double-click it. **Since v15.1** the file also holds the announcer's calls of the additional characters' names for the character select; a file made with v15 still works, without the names (make it again with v15.1 to hear them; Supermodel3-PonMi 20261225 or later). In link play, players with the file can join each other, and so can players without it; a player with it and one without it cannot. To join a room without the characters, move `sbchars.pak` to another folder.
 
 ## License / ライセンス
 
