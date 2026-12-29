@@ -2,7 +2,7 @@
 
 *(English below)*
 
-Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12人を出すためのデータ `sbchars.pak` を、**ご自分のROMから、ご自分のPCの中で**作るツールです。
+Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12人と JUNIOR、AKEMI を出すためのデータ `sbchars.pak` を、**ご自分のROMから、ご自分のPCの中で**作るツールです。
 
 **ゲームのデータ・ROM・鍵は、このツールに一切入っていません。インターネットとの通信もしません。**
 
@@ -25,9 +25,9 @@ Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12�
 ## 使い方
 
 1. `SBCharMaker.exe` を上のファイルと同じフォルダに置いて、ダブルクリックします。
-2. 同じフォルダに `sbchars.pak`（約110 MB）ができます。エミュレーターは次の起動から読み込みます。
+2. 同じフォルダに `sbchars.pak`（約120 MB）ができます。エミュレーターは次の起動から読み込みます。
 
-**v15.1 から**、キャラ選択で決定したときのアナウンサーの声（追加キャラクターの名前）も入ります。v15 で作った `sbchars.pak` もそのまま使えますが、名前は鳴りません。鳴らすには、v15.1 で作り直してください（Supermodel3-PonMi 20261225 以降）。
+**SBCharMaker とエミュレーターは、決まった組み合わせで使います。** Supermodel3-PonMi 20261229 には **v16** で作った `sbchars.pak` が必要です。前の版で作ったファイルは読み込まれません。反対に、20261228 までのエミュレーターは v16 のファイルを読み込みません（v15.1 を使ってください）。
 
 `sbchars.pak` を消せば元の4人に戻ります。リンクプレイは、**データがある人どうし、またはない人どうし**でつながります。ある人とない人は、つながりません（データを使わない部屋に入るときは、`sbchars.pak` を別のフォルダに移してください）。
 
@@ -35,7 +35,7 @@ Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12�
 
 ## English
 
-Makes `sbchars.pak`, the data for 12 additional characters in Spikeout Final Edition on Supermodel3-PonMi, **from your own ROMs, on your own PC**.
+Makes `sbchars.pak`, the data for 12 additional characters, JUNIOR and AKEMI in Spikeout Final Edition on Supermodel3-PonMi, **from your own ROMs, on your own PC**.
 
 **No game data, ROM or key is included, and the program does not use the network.**
 
@@ -44,7 +44,7 @@ Makes `sbchars.pak`, the data for 12 additional characters in Spikeout Final Edi
 - `sbchars.pak` contains game data: **do not distribute, share or sell it.**
 - The emulator works without it, with the game's own four characters.
 
-Put `SBCharMaker.exe` in the folder with `spikeofe.zip` (and `spikeout.zip` if your set is split), `spkrbtl.zip` and `gds-0005.chd` (MAME's names; the CHD may be in a `spkrbtl` folder), and double-click it. **Since v15.1** the file also holds the announcer's calls of the additional characters' names for the character select; a file made with v15 still works, without the names (make it again with v15.1 to hear them; Supermodel3-PonMi 20261225 or later). In link play, players with the file can join each other, and so can players without it; a player with it and one without it cannot. To join a room without the characters, move `sbchars.pak` to another folder.
+Put `SBCharMaker.exe` in the folder with `spikeofe.zip` (and `spikeout.zip` if your set is split), `spkrbtl.zip` and `gds-0005.chd` (MAME's names; the CHD may be in a `spkrbtl` folder), and double-click it. **SBCharMaker and the emulator must match:** Supermodel3-PonMi 20261229 needs a `sbchars.pak` made with **v16** and does not read an older one; versions up to 20261228 do not read a v16 file (use v15.1 for them). In link play, players with the file can join each other, and so can players without it; a player with it and one without it cannot. To join a room without the characters, move `sbchars.pak` to another folder.
 
 ## License / ライセンス
 
