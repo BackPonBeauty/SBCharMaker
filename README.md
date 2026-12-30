@@ -53,6 +53,6 @@ Put `SBCharMaker.exe` in the folder with `spikeofe.zip` (and `spikeout.zip` if y
 
 ## License / ライセンス
 
-無償で使えます。`SBCharMaker.exe` の再配布・改造・販売はしないでください。無保証です。使っているライブラリのライセンスは THIRD_PARTY.txt にあります。
+無償で使えます。`SBCharMaker.exe` の再配布・改造・販売はしないでください。**プログラムの解析（リバースエンジニアリング）はしないでください。**無保証です。使っているライブラリのライセンスは THIRD_PARTY.txt にあります。
 
-Free to use. Please do not redistribute, modify or sell `SBCharMaker.exe`. No warranty. Licenses of the libraries in it: THIRD_PARTY.txt.
+Free to use. Please do not redistribute, modify or sell `SBCharMaker.exe`. **Please do not reverse engineer the program.** No warranty. Licenses of the libraries in it: THIRD_PARTY.txt.
