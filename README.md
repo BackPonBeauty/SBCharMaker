@@ -2,9 +2,13 @@
 
 *(English below)*
 
-Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12人を出すためのデータ `sbchars.pak` を、**ご自分のROMから、ご自分のPCの中で**作るツールです。
+**ファンが作った非公式のもので、セガとは関係ありません。無料です。ゲームのROMは入っていません。ゲームやキャラクターの名前などの権利は、それぞれの権利者のものです。**
 
-**ゲームのデータ・ROM・鍵は、このツールに一切入っていません。インターネットとの通信もしません。**
+**This is an unofficial fan project, not affiliated with or endorsed by SEGA. It is free, and no game ROM is included. The names of the games and their characters belong to their respective owners.**
+
+Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12人と JUNIOR、AKEMI を出すためのデータ `sbchars.pak` を、**ご自分のROMから、ご自分のPCの中で**作るツールです。
+
+**ゲームのデータ・ROM・鍵は、このツールに一切入っていません。** 起動時に、Discord のログインと利用の確認のため、Discord と認証サーバーに通信します。ROMや作ったデータは送りません。
 
 ## 始める前に
 
@@ -24,14 +28,11 @@ Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12�
 
 ## 使い方
 
-1. `SBCharMaker.exe` を上のファイルと同じフォルダに置いて、ダブルクリックします。
-2. 同じフォルダに `sbchars.pak`（約110 MB）ができます。エミュレーターは次の起動から読み込みます。
+1. `SBCharMaker.exe` を上のファイルと同じフォルダに置いて、ダブルクリックします。インターネットにつないでおいてください。
+2. Discord サーバー「ポン美」のメンバーだけが使えます。Discord のログインを求められたら、ブラウザーでログインします（近くにエミュレーターのログインがあれば、それを使います）。
+3. 同じフォルダに `sbchars.pak`（約120 MB）ができます。エミュレーターは次の起動から読み込みます。このファイルは**作ったPCでだけ使えます**。別のPCに移したときや、Windows を入れ直したときは、作り直してください。
 
-**使う版は v15.1 です（v16 の配布は終了しました）。**
-
-- **Supermodel3-PonMi 20261230 以降**: v15.1 で作った `sbchars.pak` を読み込みます。JUNIOR と AKEMI も使えます。v16 で作ったファイルをお持ちなら、それもそのまま使えます。
-- **20261225〜20261228**: v15.1 のファイルを使います（JUNIOR と AKEMI は出ません）。
-- **20261229**: v15.1 のファイルは読み込めません。20261230 が出たら更新してください。
+**SBCharMaker とエミュレーターは、決まった組み合わせで使います。** Supermodel3-PonMi 20261231 からは **v16** で作った `sbchars.pak` が必要です。前の版で作ったファイルがあると起動しません。反対に、20261230 までのエミュレーターは v16 のファイルを読み込みません。
 
 `sbchars.pak` を消せば元の4人に戻ります。リンクプレイは、**データがある人どうし、またはない人どうし**でつながります。ある人とない人は、つながりません（データを使わない部屋に入るときは、`sbchars.pak` を別のフォルダに移してください）。
 
@@ -39,21 +40,19 @@ Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12�
 
 ## English
 
-Makes `sbchars.pak`, the data for 12 additional characters in Spikeout Final Edition on Supermodel3-PonMi, **from your own ROMs, on your own PC**.
+Makes `sbchars.pak`, the data for 12 additional characters, JUNIOR and AKEMI in Spikeout Final Edition on Supermodel3-PonMi, **from your own ROMs, on your own PC**.
 
-**No game data, ROM or key is included, and the program does not use the network.**
+**No game data, ROM or key is included.** At the start it connects to Discord and to our authentication server, for the Discord login and to check that it may be used. Your ROMs and the data made are not sent.
 
 - Use only data from games you legally own. Downloading ROMs shared on the internet is illegal in many countries, and extracting or converting data may be restricted where you live. Follow your local law.
 - We do not say where to get ROMs. Please do not ask for, link to or share them.
 - `sbchars.pak` contains game data: **do not distribute, share or sell it.**
 - The emulator works without it, with the game's own four characters.
 
-Put `SBCharMaker.exe` in the folder with `spikeofe.zip` (and `spikeout.zip` if your set is split), `spkrbtl.zip` and `gds-0005.chd` (MAME's names; the CHD may be in a `spkrbtl` folder), and double-click it. **The version to use is v15.1 (v16 has been withdrawn).** Supermodel3-PonMi 20261230 and later read a `sbchars.pak` made with v15.1, and have JUNIOR and AKEMI with it too; one made with v16 also works there. 20261225 to 20261228 read the v15.1 file, without JUNIOR and AKEMI. 20261229 does not read it: please update to 20261230 when it is out. In link play, players with the file can join each other, and so can players without it; a player with it and one without it cannot. To join a room without the characters, move `sbchars.pak` to another folder.
+Put `SBCharMaker.exe` in the folder with `spikeofe.zip` (and `spikeout.zip` if your set is split), `spkrbtl.zip` and `gds-0005.chd` (MAME's names; the CHD may be in a `spkrbtl` folder), and double-click it. An internet connection and a Discord login (in your browser) are needed, and only members of our Discord server can use it. The file works **only on the PC it was made on**: make it again on another PC or after reinstalling Windows. **SBCharMaker and the emulator must match:** Supermodel3-PonMi 20261231 and later need a `sbchars.pak` made with **v16** and do not start with an older one; versions up to 20261230 do not read a v16 file. In link play, players with the file can join each other, and so can players without it; a player with it and one without it cannot. To join a room without the characters, move `sbchars.pak` to another folder.
 
 ## License / ライセンス
 
 無償で使えます。`SBCharMaker.exe` の再配布・改造・販売はしないでください。無保証です。使っているライブラリのライセンスは THIRD_PARTY.txt にあります。
-SEGA とは関係のない、非公式のファン制作物です。ゲーム名と商標は各権利者のものです。
 
 Free to use. Please do not redistribute, modify or sell `SBCharMaker.exe`. No warranty. Licenses of the libraries in it: THIRD_PARTY.txt.
-An unofficial fan project, not affiliated with or endorsed by SEGA. Game titles and trademarks belong to their owners.
