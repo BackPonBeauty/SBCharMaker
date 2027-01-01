@@ -32,7 +32,7 @@ Supermodel3-PonMi の「Spikeout Final Edition」に追加キャラクター12�
 2. Discord サーバー「ポン美」のメンバーだけが使えます。Discord のログインを求められたら、ブラウザーでログインします（近くにエミュレーターのログインがあれば、それを使います）。
 3. 同じフォルダに `sbchars.pak`（約120 MB）ができます。エミュレーターは次の起動から読み込みます。このファイルは**作ったPCでだけ使えます**。別のPCに移したときや、Windows を入れ直したときは、作り直してください。
 
-**SBCharMaker とエミュレーターは、決まった組み合わせで使います。** Supermodel3-PonMi 20261231 からは **v16 か v16.1** で作った `sbchars.pak` が必要です。前の版で作ったファイルがあると起動しません。反対に、20261230 までのエミュレーターは v16 と v16.1 のファイルを読み込みません。v16 で作った人は、v16.1 で作り直すと、CHAMP の腰と、BULLET と RUDOLF の首のすき間がなくなります。
+**SBCharMaker とエミュレーターは、決まった組み合わせで使います。** Supermodel3-PonMi 20261231 からは **v16、v16.1、v16.2 のどれか**で作った `sbchars.pak` が必要です。前の版で作ったファイルがあると起動しません。反対に、20261230 までのエミュレーターは v16 以降で作ったファイルを読み込みません。v16 で作った人は、v16.2 で作り直すと、CHAMP の腰と、BULLET と RUDOLF の首のすき間がなくなります。v16.1 で作ったファイルは v16.2 と中身が同じなので、作り直しはいりません。
 
 `sbchars.pak` を消せば元の4人に戻ります。リンクプレイは、**データがある人どうし、またはない人どうし**でつながります。ある人とない人は、つながりません（データを使わない部屋に入るときは、`sbchars.pak` を別のフォルダに移してください）。
 
@@ -49,7 +49,7 @@ Makes `sbchars.pak`, the data for 12 additional characters, JUNIOR and AKEMI in 
 - `sbchars.pak` contains game data: **do not distribute, share or sell it.**
 - The emulator works without it, with the game's own four characters.
 
-Put `SBCharMaker.exe` in the folder with `spikeofe.zip` (and `spikeout.zip` if your set is split), `spkrbtl.zip` and `gds-0005.chd` (MAME's names; the CHD may be in a `spkrbtl` folder), and double-click it. An internet connection and a Discord login (in your browser) are needed, and only members of our Discord server can use it. The file works **only on the PC it was made on**: make it again on another PC or after reinstalling Windows. **SBCharMaker and the emulator must match:** Supermodel3-PonMi 20261231 and later need a `sbchars.pak` made with **v16 or v16.1** and do not start with an older one; versions up to 20261230 do not read a v16 or v16.1 file. Make a v16 file again with v16.1 to close the gaps at CHAMP's waist and at BULLET's and RUDOLF's neck. In link play, players with the file can join each other, and so can players without it; a player with it and one without it cannot. To join a room without the characters, move `sbchars.pak` to another folder.
+Put `SBCharMaker.exe` in the folder with `spikeofe.zip` (and `spikeout.zip` if your set is split), `spkrbtl.zip` and `gds-0005.chd` (MAME's names; the CHD may be in a `spkrbtl` folder), and double-click it. An internet connection and a Discord login (in your browser) are needed, and only members of our Discord server can use it. The file works **only on the PC it was made on**: make it again on another PC or after reinstalling Windows. **SBCharMaker and the emulator must match:** Supermodel3-PonMi 20261231 and later need a `sbchars.pak` made with **v16, v16.1 or v16.2** and do not start with an older one; versions up to 20261230 do not read a file made with v16 or later. Make a v16 file again with v16.2 to close the gaps at CHAMP's waist and at BULLET's and RUDOLF's neck. A file made with v16.1 has the same contents as one made with v16.2: no need to make it again. In link play, players with the file can join each other, and so can players without it; a player with it and one without it cannot. To join a room without the characters, move `sbchars.pak` to another folder.
 
 ## License / ライセンス
 
